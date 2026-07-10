@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Resource Architecture",
+  "description": "An enterprise-grade AI-powered Geospatial Intelligence and Decision Support Platform powered by Google Maps Platform and Gemini.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
